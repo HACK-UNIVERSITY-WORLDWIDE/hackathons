@@ -41,7 +41,7 @@ Each event below includes:
 
 ---
 
-### 305 CodeFest Edition Dec 2026 — Session A (Virtual · Date TBD / Not confirmed yet) & Session B
+### 305 CodeFest Edition Dec 2026 — Session A (Dec 5, 2026 · In Person @ FIU Everglades Hall MPR, Room 141) & Session B
 
 [📄 View Agenda](https://github.com/COLORSTACKATFIU/event-agendas/blob/main/2026-305codefestdec.md)
 
